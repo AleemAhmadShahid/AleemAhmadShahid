@@ -8,9 +8,9 @@ I build Python services on Apache Kafka, AI agents and browser automation. I als
 
 ## Projects
 
-**[Remote Teamwork Administrator](https://github.com/AleemAhmadShahid/remote-teamwork-administrator)**: a remote-work platform for attendance, payroll, projects, meetings and recruitment. I led the team that built the original, then rebuilt it in 2026 as 11 NestJS microservices behind an API gateway, with NATS JetStream, MongoDB and React.
+**[Remote Teamwork Administrator](https://github.com/AleemAhmadShahid/remote-teamwork-administrator)**: a remote-work platform for attendance, payroll, projects, meetings and recruitment. I built it as 12 NestJS microservices behind an API gateway, with NATS JetStream, MongoDB and React. It has face recognition check-in with OpenCV models and AI meeting minutes with the OpenAI API.
 
-**[Social Media Marketing Bot](https://github.com/AleemAhmadShahid/social-media-marketing-bot)**: turns marketing emails into vertical video reels, and posts them to Instagram and Facebook once a person approves them. Built with TypeScript, Remotion, React, Node.js, MongoDB and Redis.
+**[AI Social Media Marketing Bot](https://github.com/AleemAhmadShahid/social-media-marketing-bot)**: a Claude-powered agent pipeline that has produced 60+ finished video reels, and posts them to Instagram and Facebook once a person approves them. Built with TypeScript, Remotion, React, Node.js, MongoDB and Redis.
 
 The source code for both is private, so each page explains how the project works.
 
