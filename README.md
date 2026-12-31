@@ -12,7 +12,9 @@ I build Python services on Apache Kafka, AI agents and browser automation. I als
 
 **[AI Social Media Marketing Bot](https://github.com/AleemAhmadShahid/social-media-marketing-bot)**: a Claude-powered agent pipeline that has produced 60+ finished video reels, and posts them to Instagram and Facebook once a person approves them. Built with TypeScript, Remotion, React, Node.js, MongoDB and Redis.
 
-The source code for both is private, so each page explains how the project works.
+**Software Factory** (in active development): a pipeline that takes a ticket or GitHub issue to a tested, reviewed pull request. One Claude agent plans the change, a second writes it and a third reviews it, each in a locked-down Docker container, while plain code runs the test checks. Built with TypeScript, the Claude Agent SDK, Docker and GitHub Actions, with 175 automated tests.
+
+The source code for all three is private. The linked pages explain how the first two work.
 
 ## Skills
 
@@ -21,7 +23,7 @@ The source code for both is private, so each page explains how the project works
 | Languages | Python, TypeScript, JavaScript, SQL, Java, C++, C, PHP |
 | Databases & messaging | Apache Kafka, NATS, PostgreSQL, MongoDB, Redis, Milvus, Neo4j |
 | Frameworks & libraries | React, NestJS, Playwright, Selenium, TensorFlow, scikit-learn, pandas, NumPy |
-| Developer tools | Docker, Git, Langfuse, Prometheus, Grafana, OpenAI API |
+| Developer tools | Docker, Git, Langfuse, Prometheus, Grafana, OpenAI API, Claude Agent SDK, GitHub Actions |
 
 ## Education
 
